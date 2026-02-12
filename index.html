@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta para ti 💜</title>
+    <style>
+        body {
+            background: #f3e8ff;
+            font-family: "Georgia", serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .carta {
+            background: #ffffff;
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border: 3px solid #d9b3ff;
+        }
+        h1 {
+            color: #8b4dff;
+            font-size: 36px;
+            margin-bottom: 0;
+        }
+        h3 {
+            color: #8b4dff;
+            margin-top: 5px;
+            letter-spacing: 2px;
+        }
+        p {
+            color: #4a2b6f;
+            font-size: 20px;
+            line-height: 1.7;
+            white-space: pre-line;
+        }
+        .firma {
+            margin-top: 20px;
+            font-style: italic;
+        }
+        .pregunta {
+            margin-top: 30px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #8b4dff;
+        }
+        .botones {
+            margin-top: 20px;
+        }
+        .btn {
+            padding: 12px 25px;
+            background-color: #c79bff;
+            border: none;
+            border-radius: 12px;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.2s;
+        }
+        .btn:hover {
+            background-color: #a26fff;
+        }
+        #no {
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="carta">
+    <h1>Chikibaby,</h1>
+    <h3>14 de Febrero, 2026</h3>
+
+    <p>
+Cada día que pasa me doy cuenta de lo afortunada que soy de tenerte en mi vida. 
+Eres mi inspiración, mi alegría y mi paz.
+    </p>
+
+    <p class="firma">
+Siempre tuya,  
+Celinee 💜
+    </p>
+
+    <div class="pregunta">¿Quieres ser mi San Valentín?</div>
+
+    <div class="botones">
+        <button class="btn" onclick="alert('¡Sabía que dirías que sí! 💜✨')">Sí</button>
+        <button class="btn" id="no" onmouseover="moverNo()">No</button>
+    </div>
+</div>
+
+<script>
+function moverNo() {
+    const noBtn = document.getElementById("no");
+    noBtn.style.top = Math.random() * window.innerHeight + "px";
+    noBtn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
